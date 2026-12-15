@@ -1,15 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
   <title id="title">S.C.P. Tea Division emblem</title>
-  <desc id="desc">A containment-style circular insignia enclosing a three-leaf tea flower.</desc>
-  <g fill="none" stroke="#d8d9d1" stroke-linecap="square" stroke-linejoin="miter">
-    <path d="M111 24h98l12 43c42 17 70 53 70 96 0 38-20 70-52 87l14 42-49 14-44-31h-20l-44 31-49-14 14-42c-32-17-52-49-52-87 0-43 28-79 70-96l12-43Z" stroke-width="13"/>
-    <circle cx="160" cy="161" r="91" stroke-width="12"/>
-    <path d="M160 70v-18M79 205l-23 13M241 205l23 13" stroke-width="10"/>
+  <desc id="desc">An upright containment insignia with three radial arms and a tea-leaf bud at its centre.</desc>
+  <circle cx="160" cy="160" r="122" fill="none" stroke="#bd3e32" stroke-width="3" stroke-dasharray="74 26 74 26 74 26 74 26" transform="rotate(-18 160 160)"/>
+  <g fill="none" stroke="#e6e5dd" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter">
+    <g transform="rotate(0 160 160)">
+      <path d="M160 19 195 54H177V103M160 19 125 54H143V103"/>
+    </g>
+    <g transform="rotate(120 160 160)">
+      <path d="M160 19 195 54H177V103M160 19 125 54H143V103"/>
+    </g>
+    <g transform="rotate(240 160 160)">
+      <path d="M160 19 195 54H177V103M160 19 125 54H143V103"/>
+    </g>
+    <circle cx="160" cy="160" r="79" stroke-width="12"/>
+    <circle cx="160" cy="160" r="66" stroke="#bd3e32" stroke-width="2.5" stroke-dasharray="38 16 38 16 38 16 38 16" opacity=".85"/>
   </g>
-  <g fill="#d8d9d1">
-    <path d="M160 225c-4-31-1-59 13-84 10-17 24-29 43-38-1 25-8 47-22 65-10 13-21 25-34 57Z"/>
-    <path d="M151 220c-25-15-45-35-55-60-7-17-8-34-4-53 21 13 37 29 47 49 9 18 13 39 12 64Z"/>
-    <path d="M165 222c20-17 42-26 65-26 15 0 29 4 43 12-17 16-36 25-57 27-18 2-35-2-51-13Z"/>
-    <path d="M159 228v-77" fill="none" stroke="#17191b" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#e6e5dd">
+    <path d="M160 213c-17-23-18-51 0-80 18 29 17 57 0 80Z"/>
+    <path d="M154 210c-29-7-47-27-48-56 27 7 44 26 48 56Z"/>
+    <path d="M166 210c29-7 47-27 48-56-27 7-44 26-48 56Z"/>
+  </g>
+  <path d="M160 219V143" fill="none" stroke="#17191b" stroke-width="5" stroke-linecap="square"/>
+  <path d="M160 155c-7-11-14-17-23-20M160 173c8-11 16-17 25-20" fill="none" stroke="#17191b" stroke-width="3" stroke-linecap="square"/>
+  <g fill="none" stroke="#bd3e32" stroke-width="4" stroke-linecap="square">
+    <path d="M143 43l9 9M177 43l-9 9"/>
+    <path d="M267 174l-10 4M53 174l10 4"/>
   </g>
 </svg>
